@@ -1,0 +1,6 @@
+{
+  "name": "Atmos Control Center",
+  "description": "Formal-looking atmospheric simulation chamber dashboard for generating precision falling snowflake and rising balloon particles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
